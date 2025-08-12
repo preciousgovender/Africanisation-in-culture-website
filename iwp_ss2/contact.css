@@ -1,0 +1,453 @@
+body {
+    font-family: Arial, sans-serif;
+    background: url('https://th.bing.com/th/id/R.799e036e08427aca6ecb32a8b5bb6e2a?rik=TzwA%2bB5e4ad8hQ&pid=ImgRaw&r=0') no-repeat center center fixed;
+    background-size: cover;
+    color: #000000; /* Darker font color */
+    margin: 0
+    padding: 0;
+    min-height: 100vh; /* Ensures the body covers the full height of the viewport */
+    display: flex;
+    flex-direction: column;
+  
+  }
+  
+  header {
+    background-color: #000000; /* Dark background similar to footer */
+    color: white;
+    padding: 20px;
+    text-align: center;
+    border-bottom: 3px solid #fff; /* White border at the bottom of the header */
+    position: sticky;
+    top: 0;
+    width: 100%;
+    z-index: 1000; /* Ensures the header stays above other content */
+  }
+  
+  header h1 {
+    margin: 0;
+    font-size: 2.5em;
+  }
+  
+  nav ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 10px 0 0 0;
+  }
+  
+  nav ul li {
+    display: inline;
+    margin-right: 10px;
+  }
+  
+  nav ul li a {
+    color: white;
+    text-decoration: none;
+    padding: 10px 20px; /* Padding to create button-like appearance */
+    background-color: #444; /* Button background color */
+    border-radius: 5px; /* Rounded corners */
+    transition: background-color 0.3s ease, transform 0.3s ease; /* Smooth transition for hover effects */
+  }
+  
+  nav ul li a:hover {
+    background-color: #888; /* Lighter background on hover */
+    transform: scale(1.1); /* Slightly increase the size on hover */
+    text-decoration: none;
+  }
+  
+  main {
+    flex: 1; /* Allows the main content to grow and push footer to the bottom */
+    padding: 20px;
+    text-align: center;
+  }
+  
+  main h2 {
+    font-size: 2em;
+    margin-top: 0;
+    color: #000000; /* Darker font color */
+  }
+  
+  main p, main ul, main h3 {
+    color: #000000; /* Ensure all main text elements are dark */
+  }
+  
+  main img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px; /* Optional: rounded corners */
+  }
+  
+  footer {
+    background-color: #000000; /* Dark background similar to header */
+    color: white;
+    text-align: center;
+    padding: 10px;
+    border-top: 3px solid #fff; /* White border at the top of the footer */
+    position: relative;
+    width: 100%;
+  }
+  
+  footer p {
+    margin: 0;
+  }
+  
+  footer a {
+    color: white;
+    text-decoration: none;
+    margin: 0 10px;
+  }
+  
+  footer a img {
+    vertical-align: middle;
+  }
+  
+  footer a:hover {
+    text-decoration: underline;
+  }
+  
+  /* Responsive design */
+  @media (max-width: 768px) {
+    nav ul {
+        text-align: center;
+    }
+  
+    nav ul li {
+        display: block;
+        margin: 5px 0;
+    }
+  
+    header, footer {
+        padding: 10px;
+    }
+  }
+  
+  /* Fade-in animation */
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+      transform: translateY(20px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  
+  /* Apply fade-in animation to sections */
+  #welcome-section,
+  #fun-facts {
+    opacity: 0; /* Start invisible */
+    animation: fadeIn 2s ease-in-out forwards; /* 2s fade-in animation */
+  }
+  
+  /* Delay the fun facts section fade-in */
+  #fun-facts {
+    animation-delay: 1s; /* Fun facts fade in after 1s delay */
+  }
+  
+  
+  /* Hero Section */
+  #hero {
+    background: url('https://cdn.wallpapersafari.com/4/12/YkFXjP.jpg=0') no-repeat center center;
+    background-size: cover;
+    color: white;
+    text-align: center;
+    padding: 100px 20px;
+    position: relative;
+  }
+  
+  .hero-content {
+    max-width: 800px;
+    margin: 0 auto;
+  }
+  
+  #hero h2 {
+    font-size: 3em;
+    margin-bottom: 20px;
+    animation: fadeIn 2s ease-in-out forwards;
+  }
+  
+  #hero p {
+    font-size: 1.5em;
+    margin-bottom: 30px;
+    animation: fadeIn 3s ease-in-out forwards;
+  }
+  
+  .hero-button {
+    background-color: #ff6347;
+    color: white;
+    padding: 15px 30px;
+    text-decoration: none;
+    font-size: 1.2em;
+    border-radius: 5px;
+    animation: fadeIn 4s ease-in-out forwards;
+  }
+  
+  .hero-button:hover {
+    background-color: #ff4500;
+    transition: background-color 0.3s ease;
+  }
+  
+  /* Fade-in animation */
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+      transform: translateY(20px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  
+  /* changes start */
+  body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+    color: #333;
+  }
+  
+  header {
+    background-color: #333;
+    color: #fff;
+    padding: 10px 0;
+    text-align: center;
+  }
+  
+  nav ul {
+    list-style: none;
+    padding: 0;
+  }
+  
+  nav ul li {
+    display: inline;
+    margin: 0 15px;
+  }
+  
+  nav ul li a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+  }
+  
+  #hero {
+    background-image: url('https://th.bing.com/th/id/R.0cbe84b8e21f49631f4989b15432e0e2?rik=KKwZpLTb7QgDlA&pid=ImgRaw&r=0');
+    background-size: cover;
+    background-position: center;
+    height: 500px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    color: white;
+  }
+  
+  #hero::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.6);
+  }
+  
+  .hero-content {
+    position: relative;
+    text-align: center;
+    z-index: 1;
+  }
+  
+  .hero-content h2 {
+    font-size: 48px;
+    margin-bottom: 20px;
+  }
+  
+  .hero-content p {
+    font-size: 20px;
+    margin-bottom: 30px;
+  }
+  
+  .hero-button {
+    background-color: #ff9800;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+  }
+  
+  #welcome-section {
+    padding: 50px;
+    text-align: center;
+    background-color: burlywood;
+  }
+  
+  #welcome-section h2 {
+    font-size: 36px;
+    margin-bottom: 20px;
+  }
+  
+  #welcome-section p {
+    font-size: 18px;
+    margin-bottom: 30px;
+  }
+  
+  #welcome-section img {
+    border: 5px solid #333;
+    border-radius: 10px;
+  }
+  
+  #fun-facts {
+    padding: 50px;
+    text-align: center;
+    background-color: burlywood;
+  }
+  
+  #fun-facts h2 {
+    font-size: 36px;
+    margin-bottom: 30px;
+    color: #644343;
+  }
+  
+  .fact-container {
+    display: inline-block;
+    width: 45%;
+    margin: 20px;
+    text-align: left;
+    vertical-align: top;
+  }
+  
+  .fact-image {
+    width: 100%;
+    border-radius: 10px;
+    margin-bottom: 15px;
+  }
+  
+  footer {
+    background-color: #333;
+    color: white;
+    padding: 20px;
+    text-align: center;
+  }
+  
+  .social-media {
+    margin-top: 15px;
+  }
+  
+  .social-media a img {
+    margin: 0 10px;
+    border-radius: 50%;
+  }
+
+  /* contact styles */
+  body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: burlywood;
+    color: #333;
+  }
+
+  header {
+    background-color: #333;
+    color: white;
+    padding: 10px 0;
+    text-align: center;
+  }
+
+  nav ul {
+    list-style: none;
+    padding: 0;
+  }
+
+  nav ul li {
+    display: inline;
+    margin: 0 15px;
+  }
+
+  nav ul li a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+  }
+
+  main {
+    padding: 50px;
+    max-width: 800px;
+    margin: auto;
+    background-color: burlywood;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  }
+
+  h2 {
+    text-align: center;
+    color: #333;
+    font-size: 36px;
+    margin-bottom: 30px;
+  }
+
+  p {
+    text-align: center;
+    font-size: 18px;
+    margin-bottom: 30px;
+  }
+
+  form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  label {
+    font-weight: bold;
+  }
+
+  input[type="text"], 
+  input[type="email"], 
+  textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+  }
+
+  textarea {
+    resize: vertical;
+  }
+
+  button[type="submit"] {
+    padding: 15px;
+    background-color: #ff9800;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+
+  button[type="submit"]:hover {
+    background-color: #e68900;
+  }
+
+  footer {
+    background-color: #333;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    margin-top: 50px;
+  }
+
+  .social-media {
+    margin-top: 15px;
+  }
+
+  .social-media a img {
+    margin: 0 10px;
+    border-radius: 50%;
+  }

@@ -1,0 +1,563 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us</title>
+  <link rel="stylesheet" href="about.css">
+  
+ 
+</head>
+<style>
+  
+
+  body {
+    font-family: Arial, sans-serif;
+    background: url('https://th.bing.com/th/id/R.799e036e08427aca6ecb32a8b5bb6e2a?rik=TzwA%2bB5e4ad8hQ&pid=ImgRaw&r=0') no-repeat center center fixed;
+    background-size: cover;
+    color: #000000; /* Darker font color */
+    margin: 0
+    padding: 0;
+    min-height: 100vh; /* Ensures the body covers the full height of the viewport */
+    display: flex;
+    flex-direction: column;
+  
+  }
+  
+  header {
+    background-color: #000000; /* Dark background similar to footer */
+    color: white;
+    padding: 20px;
+    text-align: center;
+    border-bottom: 3px solid #fff; /* White border at the bottom of the header */
+    position: sticky;
+    top: 0;
+    width: 100%;
+    z-index: 1000; /* Ensures the header stays above other content */
+  }
+  
+  header h1 {
+    margin: 0;
+    font-size: 2.5em;
+  }
+  
+  nav ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 10px 0 0 0;
+  }
+  
+  nav ul li {
+    display: inline;
+    margin-right: 10px;
+  }
+  
+  nav ul li a {
+    color: white;
+    text-decoration: none;
+    padding: 10px 20px; /* Padding to create button-like appearance */
+    background-color: #444; /* Button background color */
+    border-radius: 5px; /* Rounded corners */
+    transition: background-color 0.3s ease, transform 0.3s ease; /* Smooth transition for hover effects */
+  }
+  
+  nav ul li a:hover {
+    background-color: #888; /* Lighter background on hover */
+    transform: scale(1.1); /* Slightly increase the size on hover */
+    text-decoration: none;
+  }
+  
+  main {
+    flex: 1; /* Allows the main content to grow and push footer to the bottom */
+    padding: 20px;
+    text-align: center;
+  }
+  
+  main h2 {
+    font-size: 2em;
+    margin-top: 0;
+    color: #000000; /* Darker font color */
+  }
+  
+  main p, main ul, main h3 {
+    color: #000000; /* Ensure all main text elements are dark */
+  }
+  
+  main img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px; /* Optional: rounded corners */
+  }
+  
+  footer {
+    background-color: #000000; /* Dark background similar to header */
+    color: white;
+    text-align: center;
+    padding: 10px;
+    border-top: 3px solid #fff; /* White border at the top of the footer */
+    position: relative;
+    width: 100%;
+  }
+  
+  footer p {
+    margin: 0;
+  }
+  
+  footer a {
+    color: white;
+    text-decoration: none;
+    margin: 0 10px;
+  }
+  
+  footer a img {
+    vertical-align: middle;
+  }
+  
+  footer a:hover {
+    text-decoration: underline;
+  }
+  
+  /* Responsive design */
+  @media (max-width: 768px) {
+    nav ul {
+        text-align: center;
+    }
+  
+    nav ul li {
+        display: block;
+        margin: 5px 0;
+    }
+  
+    header, footer {
+        padding: 10px;
+    }
+  }
+  
+  /* Fade-in animation */
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+      transform: translateY(20px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  
+  /* Apply fade-in animation to sections */
+  #welcome-section,
+  #fun-facts {
+    opacity: 0; /* Start invisible */
+    animation: fadeIn 2s ease-in-out forwards; /* 2s fade-in animation */
+  }
+  
+  /* Delay the fun facts section fade-in */
+  #fun-facts {
+    animation-delay: 1s; /* Fun facts fade in after 1s delay */
+  }
+  
+  
+  /* Hero Section */
+  #hero {
+    background: url('https://cdn.wallpapersafari.com/4/12/YkFXjP.jpg=0') no-repeat center center;
+    background-size: cover;
+    color: white;
+    text-align: center;
+    padding: 100px 20px;
+    position: relative;
+  }
+  
+  .hero-content {
+    max-width: 800px;
+    margin: 0 auto;
+  }
+  
+  #hero h2 {
+    font-size: 3em;
+    margin-bottom: 20px;
+    animation: fadeIn 2s ease-in-out forwards;
+  }
+  
+  #hero p {
+    font-size: 1.5em;
+    margin-bottom: 30px;
+    animation: fadeIn 3s ease-in-out forwards;
+  }
+  
+  .hero-button {
+    background-color: #ff6347;
+    color: white;
+    padding: 15px 30px;
+    text-decoration: none;
+    font-size: 1.2em;
+    border-radius: 5px;
+    animation: fadeIn 4s ease-in-out forwards;
+  }
+  
+  .hero-button:hover {
+    background-color: #ff4500;
+    transition: background-color 0.3s ease;
+  }
+  
+  /* Fade-in animation */
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+      transform: translateY(20px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  
+  /* changes start */
+  body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+    color: #333;
+  }
+  
+  header {
+    background-color: #333;
+    color: #fff;
+    padding: 10px 0;
+    text-align: center;
+  }
+  
+  nav ul {
+    list-style: none;
+    padding: 0;
+  }
+  
+  nav ul li {
+    display: inline;
+    margin: 0 15px;
+  }
+  
+  nav ul li a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+  }
+  
+  #hero {
+    background-image: url('https://th.bing.com/th/id/R.0cbe84b8e21f49631f4989b15432e0e2?rik=KKwZpLTb7QgDlA&pid=ImgRaw&r=0');
+    background-size: cover;
+    background-position: center;
+    height: 500px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    color: white;
+  }
+  
+  #hero::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.6);
+  }
+  
+  .hero-content {
+    position: relative;
+    text-align: center;
+    z-index: 1;
+  }
+  
+  .hero-content h2 {
+    font-size: 48px;
+    margin-bottom: 20px;
+  }
+  
+  .hero-content p {
+    font-size: 20px;
+    margin-bottom: 30px;
+  }
+  
+  .hero-button {
+    background-color: #ff9800;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+  }
+  
+  #welcome-section {
+    padding: 50px;
+    text-align: center;
+    background-color: burlywood;
+  }
+  
+  #welcome-section h2 {
+    font-size: 36px;
+    margin-bottom: 20px;
+  }
+  
+  #welcome-section p {
+    font-size: 18px;
+    margin-bottom: 30px;
+  }
+  
+  #welcome-section img {
+    border: 5px solid #333;
+    border-radius: 10px;
+  }
+  
+  #fun-facts {
+    padding: 50px;
+    text-align: center;
+    background-color: burlywood;
+  }
+  
+  #fun-facts h2 {
+    font-size: 36px;
+    margin-bottom: 30px;
+    color: #644343;
+  }
+  
+  .fact-container {
+    display: inline-block;
+    width: 45%;
+    margin: 20px;
+    text-align: left;
+    vertical-align: top;
+  }
+  
+  .fact-image {
+    width: 100%;
+    border-radius: 10px;
+    margin-bottom: 15px;
+  }
+  
+  footer {
+    background-color: #333;
+    color: white;
+    padding: 20px;
+    text-align: center;
+  }
+  
+  .social-media {
+    margin-top: 15px;
+  }
+  
+  .social-media a img {
+    margin: 0 10px;
+    border-radius: 50%;
+  }
+  
+  /* about styles */
+  body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #1b1b1b;
+    color: #ddd;
+  }
+
+  header {
+    background-color: #333;
+    padding: 20px;
+    text-align: center;
+    color: #fff;
+  }
+
+  nav ul {
+    list-style-type: none;
+    padding: 0;
+  }
+
+  nav ul li {
+    display: inline;
+    margin: 0 15px;
+  }
+
+  nav ul li a {
+    text-decoration: none;
+    color: whitesmoke;
+    font-weight: bold;
+    transition: color 0.3s ease;
+  }
+
+  nav ul li a:hover {
+    color: white;
+  }
+
+  main {
+    padding: 40px;
+    max-width: 1200px;
+    margin: auto;
+  }
+
+  section {
+    margin-bottom: 40px;
+    padding: 20px;
+    background-color: bisque;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+  }
+
+  h2, h3 {
+    color: white;
+    margin-bottom: 20px;
+  }
+
+  p, ul {
+    line-height: 1.6;
+    color: #ccc;
+  }
+
+  ul {
+    list-style-type: disc;
+    margin-left: 20px;
+  }
+
+  img {
+    display: block;
+    margin: 20px auto;
+    max-width: 100%;
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.3);
+  }
+
+  iframe, video {
+    display: block;
+    margin: 20px auto;
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.3);
+  }
+
+  .team-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+  }
+
+  .team-list li {
+    background-color:grey;
+    padding: 15px;
+    border-radius: 10px;
+    width: calc(33% - 40px);
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+    text-align: center;
+    color: white;
+  }
+
+  .team-list li:hover {
+    background-color: #555;
+  }
+
+  footer {
+    background-color: #333;
+    color: #fff;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+  }
+
+  footer p {
+    margin: 0;
+  }
+
+  footer .social-media a {
+    margin: 0 10px;
+    color: wheat;
+    text-decoration: none;
+    font-size: 18px;
+    transition: color 0.3s ease;
+  }
+
+  footer .social-media a:hover {
+    color: #e68900;
+  }
+/* about us end */
+</style>
+<body>
+  <header>
+    <h1>Africanisation in Culture</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="aboutus.html">About Us</a></li>
+        <li><a href="definition-significance.html">Definition & Significance</a></li>
+        <li><a href="contact-us.html">Contact Us</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <h2>About Us</h2>
+      <p>Welcome to Africanisation in Culture! We are dedicated to exploring and promoting the rich and diverse cultural heritage of Africa, with a focus on the traditions and practices of the Shona and Sukuma peoples.</p>
+      <p>Our mission is to provide insightful and educational content that highlights the significance of African cultural practices, arts, music, and traditions. We aim to preserve and celebrate the unique cultural identities of Africa in a globalized world.</p>
+    </section>
+
+    <section>
+      <h2>Interesting Facts About Shona and Sukuma Cultures</h2>
+      
+      <h3>Shona Culture</h3>
+      <ul>
+        <li><strong>Language:</strong> The Shona people speak the Shona language, one of the most widely spoken Bantu languages in Zimbabwe.</li>
+        <li><strong>Great Zimbabwe:</strong> The Shona people are descendants of the builders of Great Zimbabwe, an ancient city known for its impressive stone ruins.</li>
+        <li><strong>Mbira Music:</strong> The mbira, a traditional thumb piano, is central to Shona music and spiritual practices.</li>
+      </ul>
+      <img src="https://www.tripsavvy.com/thmb/VC-ISbxJnZnHcivbiZF35UtG3vo=/5197x3398/filters:no_upscale():max_bytes(150000):strip_icc()/zimbabwe-bird--great-zimbabwe-ruins--zimbabwe-94123086-5c263466c9e77c00010aa0ad.jpg" alt="Great Zimbabwe" width="600" height="400">
+      
+      <h3>Sukuma Culture</h3>
+      <ul>
+        <li><strong>Largest Ethnic Group in Tanzania:</strong> The Sukuma are the largest ethnic group in Tanzania, primarily living in the northwest near Lake Victoria.</li>
+        <li><strong>Traditional Dance:</strong> The Sukuma are known for their vibrant traditional dances, including the Bugobogobo and Malipenga dances.</li>
+        <li><strong>Ngoma Drumming:</strong> The ngoma drum is a key instrument in Sukuma music and is used in various ceremonies and celebrations.</li>
+      </ul>
+    </section>
+
+    <section id="video-section">
+      <h2>Sukuma Traditional Dance</h2>
+      <iframe width="560" height="315" src="media/Sukuma Dance - Mwanza, Tanzania.mp4" title="Sukuma Traditional Dance" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+    </section>
+
+    <section id="video-section">
+      <h2>Zimbabwean Marimba record</h2>
+      <video width="600" height="400" controls>
+        <source src="media/Zimbabwe breaks the marimba world Record.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+      </video>
+    </section>
+
+    <section>
+      <h2>MY RESOUCE</h2>
+      <ul class="team-list">
+        <li>Souht African RESOURCE</li>
+        <li>Acedemia.edu</li>
+        <li>Britannica</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Our Vision</h2>
+      <p>We envision a world where African cultures are embraced and celebrated globally. Through our website, we hope to foster a greater understanding and appreciation of African heritage.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2024 Africanisation in Culture. All rights reserved.</p>
+    <div class="social-media">
+      <a href="https://facebook.com/YourPage" target="_blank">
+        <img src="images/facebook-icon.png" alt="Facebook" width="32" height="32">
+      </a>
+      <a href="https://twitter.com/YourPage" target="_blank">
+        <img src="images/twitter-icon.png" alt="Twitter" width="32" height="32">
+      </a>
+    </div>
+  </footer>
+</body>
+</html>
